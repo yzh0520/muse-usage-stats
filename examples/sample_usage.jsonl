@@ -1,0 +1,15 @@
+{"date": "2026-12-27", "category": "主对话", "input_tokens": 182000, "output_tokens": 9400, "_note": "sample 合成示例数据，非真实用量"}
+{"date": "2026-12-27", "category": "子代理", "input_tokens": 96000, "output_tokens": 6100, "_note": "sample"}
+{"date": "2026-12-27", "category": "浏览器", "input_tokens": 41000, "output_tokens": 2300, "_note": "sample"}
+{"date": "2026-12-26", "category": "主对话", "input_tokens": 154000, "output_tokens": 8800, "_note": "sample"}
+{"date": "2026-12-26", "category": "定时任务", "input_tokens": 38000, "output_tokens": 1900, "_note": "sample"}
+{"date": "2026-12-26", "category": "Feed", "input_tokens": 27000, "output_tokens": 1500, "_note": "sample"}
+{"date": "2026-12-25", "category": "主对话", "input_tokens": 201000, "output_tokens": 11200, "_note": "sample"}
+{"date": "2026-12-25", "category": "子代理", "input_tokens": 73000, "output_tokens": 4800, "_note": "sample"}
+{"date": "2026-12-24", "category": "主对话", "input_tokens": 99000, "output_tokens": 5600, "_note": "sample"}
+{"date": "2026-12-24", "category": "自我改善", "input_tokens": 46000, "output_tokens": 2700, "_note": "sample"}
+{"date": "2026-12-22", "category": "主对话", "input_tokens": 131000, "output_tokens": 7300, "_note": "sample"}
+{"date": "2026-12-22", "category": "浏览器", "input_tokens": 35000, "output_tokens": 1800, "_note": "sample"}
+{"date": "2026-12-19", "category": "主对话", "input_tokens": 118000, "output_tokens": 6600, "_note": "sample"}
+{"date": "2026-12-19", "category": "定时任务", "input_tokens": 29000, "output_tokens": 1400, "_note": "sample"}
+{"date": "2026-12-15", "category": "主对话", "input_tokens": 87000, "output_tokens": 4900, "_note": "sample"}

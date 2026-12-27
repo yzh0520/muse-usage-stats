@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地真实用量日志（绝不入库）
+*.jsonl
+!examples/sample_usage.jsonl
+usage*.json
+.xkit_state.json
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
